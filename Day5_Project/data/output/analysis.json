@@ -1,0 +1,138 @@
+{
+    "candidate_profile": {
+        "name": "Muhammad Abdullah",
+        "email": "imabdullah779@gmail.com",
+        "phone": "+923057679880",
+        "location": "Lahore, Pakistan",
+        "total_experience_years": 0.5,
+        "education": [
+            {
+                "degree": "Bachelor of Science in Computer Science",
+                "institution": "University of Engineering & Technology (UET), Lahore",
+                "graduation_year": "2026"
+            }
+        ],
+        "experience": [
+            {
+                "job_title": "Shopify Developer Intern",
+                "company": "Technogrooves",
+                "duration": "Aug 2026 – Present",
+                "responsibilities": [
+                    "Built and customized Shopify storefronts using HTML, CSS, Liquid, and JavaScript for client-ready themes.",
+                    "Debugged theme sections and collaborated with the team to ship responsive, production-ready Shopify stores."
+                ]
+            },
+            {
+                "job_title": "Web Developer Intern",
+                "company": "CodeCelix",
+                "duration": "Feb 2026 – Apr 2026",
+                "responsibilities": [
+                    "Tested the application across different devices to ensure functionality, responsiveness, and alignment with user requirements before production.",
+                    "Collaborated with the development team and deployed the application on Vercel and Render."
+                ]
+            },
+            {
+                "job_title": "MERN Stack Intern",
+                "company": "Codedile Solutions",
+                "duration": "June 2025 – Aug 2025",
+                "responsibilities": [
+                    "Developed responsive front-end interfaces using React.js and integrated them with back-end services through REST APIs.",
+                    "Collaborated with mentors and developers in a startup environment using Git and GitHub."
+                ]
+            }
+        ],
+        "technical_skills": [
+            "JavaScript (ES6+)",
+            "TypeScript",
+            "CSS",
+            "React.js",
+            "Redux",
+            "Bootstrap",
+            "Node.js",
+            "Express.js",
+            "REST APIs",
+            "MongoDB",
+            "Git",
+            "GitHub",
+            "Postman",
+            "VS Code",
+            "Vercel",
+            "Render"
+        ],
+        "soft_skills": [],
+        "projects": [
+            {
+                "name": "AI-Powered House Bidding Platform (FYP)",
+                "description": "Architected a full-stack real estate platform with secure contractor-client workflows, project management, and real-time property bidding, using WebSocket technology to synchronize bids and deliver instant auction updates to concurrent users with low latency. Integrated Machine Learning models using Random Forest and PyTorch to generate intelligent 2D floor plans with spatial validation for accurate room layout recommendations.",
+                "technologies": [
+                    "MERN",
+                    "WebSocket"
+                ]
+            },
+            {
+                "name": "E-Commerce Platform",
+                "description": "Built a production-ready e-commerce platform with JWT authentication, role-based authorization, protected routes, Cloudinary integration, and a responsive admin dashboard. Improved performance and UX with server-side pagination, debounced search, skeleton loaders, and React Error Boundaries, and managed cart/wishlist state with Redux Toolkit.",
+                "technologies": [
+                    "MERN Stack",
+                    "TS",
+                    "Redux"
+                ]
+            },
+            {
+                "name": "Blood Donor Management System",
+                "description": "Designed a full-stack donor-recipient matchmaking platform with role-based access and search functionality for blood banks, donors, and recipients, integrating Firebase Realtime Database for live synchronization of blood inventory, donor availability, and incoming requests.",
+                "technologies": [
+                    "HTML",
+                    "CSS",
+                    "JavaScript",
+                    "Node.js",
+                    "Firebase"
+                ]
+            }
+        ],
+        "certifications": [],
+        "additional_information": []
+    },
+    "job_analysis": {
+        "job_title": "Backend Engineer",
+        "overall_match_percentage": 81.2,
+        "score_breakdown": {
+            "skills": 88.0,
+            "experience": 50.0,
+            "education": 100.0,
+            "projects": 90.0,
+            "certifications": 100.0
+        },
+        "matched_skills": [
+            "Node.js",
+            "Express.js",
+            "REST APIs",
+            "MongoDB",
+            "JWT Authentication",
+            "Git",
+            "GitHub"
+        ],
+        "missing_skills": [
+            "Python"
+        ],
+        "matched_requirements": [
+            "1+ years of backend development experience",
+            "Bachelor's degree in Computer Science"
+        ],
+        "missing_requirements": [
+            "Python"
+        ],
+        "strengths": [
+            "Strong Node.js and Express.js experience",
+            "Proficient in MongoDB and REST API development",
+            "Experience with JWT authentication",
+            "Version control with Git and GitHub",
+            "Full-stack project experience"
+        ],
+        "weaknesses": [
+            "Lacks Python experience",
+            "Insufficient overall backend development experience (less than 1 year)"
+        ],
+        "final_assessment": "The candidate demonstrates solid backend skills with Node.js, Express.js, MongoDB, and JWT authentication, and has relevant project experience. However, the lack of Python experience and limited overall backend development tenure (under 1 year) may be a concern for this role. They could be considered for a junior or internship position while gaining more backend experience and Python proficiency."
+    }
+}
