@@ -1,0 +1,25 @@
+[project]
+name = "day10"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "abdullah-CS-2026", email = "iamabdullah536@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "groq>=1.7.0",
+    "langchain-experimental>=0.4.2",
+    "langchain-huggingface>=1.3.0",
+    "langchain-text-splitters>=1.2.0",
+    "python-dotenv>=1.2.4",
+    "sentence-transformers>=6.3.0",
+    "tiktoken>=0.14.0",
+]
+
+[project.scripts]
+day10 = "day10:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"

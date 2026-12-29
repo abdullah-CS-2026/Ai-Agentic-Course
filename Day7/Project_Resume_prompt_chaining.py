@@ -139,9 +139,7 @@ def extract_resume_text(file_path):
 
             for row in table.rows:
 
-                text += " | ".join(
-                    cell.text for cell in row.cells
-                ) + "\n"
+                text += " | ".join( cell.text for cell in row.cells) + "\n"
 
     else:
 
@@ -659,4 +657,3 @@ if __name__ == "__main__":
 
 if __name__ == "__main__":
     main()
-
